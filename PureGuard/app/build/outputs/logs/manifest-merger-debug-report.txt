@@ -1,0 +1,167 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:2:1-59:12
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:2:1-59:12
+	package
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:3:5-66
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:3:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:4:5-78
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:4:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:5:5-80
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:5:22-78
+uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:6:5-94
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:6:22-92
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:7:5-76
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:7:22-74
+uses-permission#com.android.alarm.permission.SET_ALARM
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:8:5-77
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:8:22-75
+queries
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:10:5-15:15
+intent#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:11:9-14:18
+action#android.intent.action.MAIN
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:12:13-64
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:12:21-62
+category#android.intent.category.LAUNCHER
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:13:13-72
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:13:23-70
+application
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:17:5-58:19
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:17:5-58:19
+	android:extractNativeLibs
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:18:9-41
+	android:roundIcon
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:20:9-48
+	android:icon
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:19:9-43
+	android:allowBackup
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:22:9-36
+	android:theme
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:21:9-66
+activity#com.pureguard.app.MainActivity
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:24:9-34:20
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:24:48-71
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:24:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:25:13-28:29
+intent-filter#action:name:android.intent.action.SEND+category:name:android.intent.category.DEFAULT+data:mimeType:text/plain
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:29:13-33:29
+action#android.intent.action.SEND
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:30:17-68
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:30:25-66
+category#android.intent.category.DEFAULT
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:31:17-75
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:31:27-73
+data
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:32:17-54
+	android:mimeType
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:32:23-52
+service#com.pureguard.app.DnsVpnService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:36:9-39:19
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:36:48-72
+	android:permission
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:37:13-69
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:36:18-47
+intent-filter#action:name:android.net.VpnService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:38:13-91
+action#android.net.VpnService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:38:28-75
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:38:36-73
+service#com.pureguard.app.GuardAccessibilityService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:41:9-45:19
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:41:60-84
+	android:permission
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:42:13-79
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:41:18-59
+intent-filter#action:name:android.accessibilityservice.AccessibilityService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:43:13-118
+action#android.accessibilityservice.AccessibilityService
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:43:28-102
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:43:36-100
+meta-data#android.accessibilityservice
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:44:13-114
+	android:resource
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:44:68-112
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:44:24-67
+receiver#com.pureguard.app.AdminReceiver
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:47:9-51:20
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:47:49-72
+	android:permission
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:48:13-70
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:47:19-48
+meta-data#android.app.device_admin
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:49:13-102
+	android:resource
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:49:64-100
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:49:24-63
+intent-filter#action:name:android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:50:13-108
+action#android.app.action.DEVICE_ADMIN_ENABLED
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:50:28-92
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:50:36-90
+receiver#com.pureguard.app.ReminderReceiver
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:53:9-78
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:53:52-76
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:53:19-51
+receiver#com.pureguard.app.BootReceiver
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:55:9-57:20
+	android:exported
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:55:48-71
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:55:19-47
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:56:13-105
+action#android.intent.action.BOOT_COMPLETED
+ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:56:28-89
+	android:name
+		ADDED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml:56:36-87
+uses-sdk
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\AndroidManifest.xml

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.pureguard.app-debug-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.pureguard.app-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.pureguard.app-debug-4:/xml_device_admin.xml.flat",
+        "source": "com.pureguard.app-main-6:/xml/device_admin.xml"
+    },
+    {
+        "merged": "com.pureguard.app-debug-4:/xml_accessibility_config.xml.flat",
+        "source": "com.pureguard.app-main-6:/xml/accessibility_config.xml"
+    }
+]
