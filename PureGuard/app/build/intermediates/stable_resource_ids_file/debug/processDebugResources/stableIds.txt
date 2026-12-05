@@ -1,5 +1,0 @@
-com.pureguard.app:xml/device_admin = 0x7f030001
-com.pureguard.app:string/a11y_desc = 0x7f020000
-com.pureguard.app:xml/accessibility_config = 0x7f030000
-com.pureguard.app:string/app_name = 0x7f020001
-com.pureguard.app:mipmap/ic_launcher = 0x7f010000

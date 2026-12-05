@@ -1,7 +1,0 @@
-com.pureguard.app-pngs-0 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\build\generated\res\pngs\debug
-com.pureguard.app-resValues-1 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\build\generated\res\resValues\debug
-com.pureguard.app-packageDebugResources-2 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.pureguard.app-packageDebugResources-3 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.pureguard.app-debug-4 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.pureguard.app-debug-5 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\debug\res
-com.pureguard.app-main-6 E:\Downloads\PureGuard_v5\Cadence_Project\PureGuard\app\src\main\res
